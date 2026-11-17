@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Optometrist's world: Snellen chart red, chart-white paper, lens yellow for what stays sharp. */
+@theme {
+    --color-primary: oklch(0.577 0.19 31);
+    --color-background: oklch(0.968 0.007 241);
+    --color-foreground: oklch(0.22 0.02 241);
+    --color-slip: oklch(0.993 0.003 241);
+    --color-lens: oklch(0.867 0.183 105);
+    --color-lens-ink: oklch(0.32 0.07 105);
+    --color-veil: oklch(0.17 0.012 241);
+    --color-veil-ink: oklch(0.97 0.005 241);
+    --color-ruler: oklch(0.738 0.041 241);
+    --color-correct: oklch(0.62 0.15 150);
+
+    --font-sans: "Hedvig Letters Sans", sans-serif;
+    --font-display: "Hedvig Letters Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+}
